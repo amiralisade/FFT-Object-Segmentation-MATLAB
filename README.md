@@ -26,7 +26,7 @@ $$P_{\text{final}} = \alpha \cdot P_{\text{subject}} + (1 - \alpha) \cdot P_{\te
 ![Gaussian Smoothed Mask](results/q2i.png)
 
 **Step 4 — Final Extracted Subject:**
-![Final Extracted Eagle](results/q2j.jpg)
+![Final Extracted Eagle](results/q2j.png)
 
 ---
 
@@ -34,7 +34,7 @@ $$P_{\text{final}} = \alpha \cdot P_{\text{subject}} + (1 - \alpha) \cdot P_{\te
 
 | Subject 1 | Subject 2 | Subject 3 |
 | :---: | :---: | :---: |
-| ![Subject 1](results/q2n1.png) | ![Subject 2](results/q2n2.png) | ![Subject 3](results/q2n3.jpg) |
+| ![Subject 1](results/q2n1.png) | ![Subject 2](results/q2n2.png) | ![Subject 3](results/q2n3.png) |
 
 ## Usage
 
