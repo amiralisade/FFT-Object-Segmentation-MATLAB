@@ -12,6 +12,29 @@ A frequency-domain image processing toolkit in **MATLAB** for foreground object 
 $$P_{\text{final}} = \alpha \cdot P_{\text{subject}} + (1 - \alpha) \cdot P_{\text{background}}$$
 
 5. **Multi-Object Extraction:** Labels connected components (`bwlabel`), filters noise via relative area thresholding, and crops/exports each subject using `regionprops`.
+   ## Visual Results
+
+### 1. Single-Object Segmentation Pipeline (2D FFT + Custom Fill + Gaussian Feathering)
+
+**Step 1 — Quantization & Spectral Edge Extraction:**
+![Quantized Image and Edges](results/q2g.png)
+
+**Step 2 — Bidirectional Fill & Solid Mask Generation:**
+![Mask Filling Pipeline](results/q2h.png)
+
+**Step 3 — Gaussian Edge Feathering:**
+![Gaussian Smoothed Mask](results/q2i.png)
+
+**Step 4 — Final Extracted Subject:**
+![Final Extracted Eagle](results/q2j.jpg)
+
+---
+
+### 2. Automatic Multi-Object Extraction
+
+| Subject 1 | Subject 2 | Subject 3 |
+| :---: | :---: | :---: |
+| ![Subject 1](results/q2n1.png) | ![Subject 2](results/q2n2.png) | ![Subject 3](results/q2n3.jpg) |
 
 ## Usage
 
